@@ -1,2 +1,2 @@
 Welcome to the Climate_Obstruction wiki!
-This contains additional screen shots from the current tool that have not been included in any papers submitted for publication. 
+This contains additional screen shots from the current tool that have not been included in any papers submitted for publication. Use the nav bar on the right to go to each page which contains the question and response, the initial Gruff visualization of the matching knowledge graph objects and in some cases enhanced graphs where the user expanded nodes, used different layout, etc.  
