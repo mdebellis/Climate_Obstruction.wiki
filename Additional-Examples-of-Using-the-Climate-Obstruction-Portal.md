@@ -6,3 +6,4 @@ This page has a list of all the pages that show examples of using the Climate Ob
 * [Has Alpro been involved in any complaints about ads?](https://github.com/mdebellis/Climate_Obstruction/wiki/Alpro)
 * [Are there any conspiracy theories linking climate change and the Covid pandemic?](https://github.com/mdebellis/Climate_Obstruction/wiki/Are-there-any-conspiracy-theories-linking-climate-change-and-the-Covid-pandemic%3F)
 * [Are there any alegations about Alpo?](https://github.com/mdebellis/Climate_Obstruction/wiki/Are-there-any-alegations-about-Alpo%3F)
+* [Innocent Ltd. and Greenwashing](https://github.com/mdebellis/Climate_Obstruction/wiki/Innocent-Ltd-Green-Washing)
