@@ -1,0 +1,1 @@
+See the file: [Greenwashing Examples](https://github.com/mdebellis/Climate_Obstruction/blob/main/tests/GreenwashingClassificationExamples.csv) for examples of how the system classifies new examples of Greenwashing.
