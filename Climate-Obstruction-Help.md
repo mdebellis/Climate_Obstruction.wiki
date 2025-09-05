@@ -1,2 +1,19 @@
 # Climate Obstruction Portal Help
-This is the home help page for users of the Climate Obstruction Portal.
+This is the home help page for users of the Climate Obstruction Portal. Below is the user interface that is the way to enter new prompts. Going from the upper left corner downward, the first field is **Number of Results to Show**. This must be an integer between 1 - 20. It determines the maximum number of answers ChatGPT will generate. The next field is **Relevance Threshold**. This must be a floating point number greater than 0 and less than or equal to 1. This number determines how close a match the vector for a string in the corpus needs to be to be considered usable to generate an answer. Typical values are between .5 - .7. These two fields are related. The lower the threshold, the more matching strings are used and hence the higher the number of possible answers. The next field: **Enter question here** is where you type your question. Make sure to hit <control><enter> to enter your question. The **Answer **field is where the response(s) will be displayed. This is scrollable.
+
+Below that is **View answer graph in Gruff**. This is still a bit buggy. It should take you to a tab where AllegroGraph is running and if you are lucky and have the Gruff visual browser in a tab then it may take you to that tab... but it also may not. Gruff is a tool to visualize the knowledge graph. If you don't have it up go to any AllegroGraph tab. Make sure the climate_obstruction repository is selected. Then look for an icon that has a black background with various colored nodes and links (the AllegroGraph logo) and has the label Gruff below it. That will launch or take you to Gruff. The next image below shows the main AllegroGraph page with climate_obstruction selected and Gruff in the left side bar. 
+
+![Climate Portal UI](https://github.com/user-attachments/assets/e2c4d061-3650-4387-9674-81a017cd6d17)
+
+
+![Gruff Entry Point](https://github.com/user-attachments/assets/3d991b68-ba87-47e4-9521-9120436f083f)
+
+The image above is the start page for AllegroGraph and shows how the UI will look when the climate_obstruction repository is selected. The icon for Gruff is in the lower right side and has a red box around it. Click on that to launch Gruff. 
+
+Gruff has several views. To start you want to be in the **Query View**. Click on the View menu (the one next to **File**) and select **Query View**. That will take you to a view that looks like the screen print below. 
+
+![Gruff Query View](https://github.com/user-attachments/assets/c55844bc-5911-4c29-9543-851d232ed288)
+
+The text in the top box is a query language called SPARQL. Delete all of the text that is there but make sure to _**delete **_it do not do a cut. The reason is that every time you ask the system a new question it puts the SPARQL query on the copy/paste stack. So after you delete the text that is there then do a paste (<control> V). That will paste a long query into the window. Select the **Run Query** button (the first big button right below the menu bar). You should see a table of data displayed in the pane at the bottom. Now select the **Create Visual Graph** button. That will take you to the Graph View in that tab and will display the results of the query as a graph. The nodes in the graph are usually instances of a class. On the left side there is a list of each type of node in the graph, color coded for the kind of class it is. There is also a color coding for the links which are properties. 
+
+There are many ways to expand the graph, change its orientation, display more nodes, visit web sites associated with each node, etc. If you understand the RDF language that implements OWL then you should be able to just play around with Gruff and find all the ways to use it to browse and rework the graph. This documentation will also be expanded with additional information about how to use Gruff in the future. 
